@@ -18,6 +18,7 @@ ios/Pods/
 
 # IDE / OS
 .idea/
+*.iml
 *.log
 *.tmp
 .DS_Store
